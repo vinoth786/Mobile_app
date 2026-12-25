@@ -1,0 +1,401 @@
+{
+  "@@locale": "en",
+  "accept": "Accept",
+  "account": "Account",
+  "addPhotos": "Add photos",
+  "addProperty": "Add property",
+  "addRoom": "Add room",
+  "addSlot": "Add time slot",
+  "addVideo": "Add video",
+  "address": "Address",
+  "allBookings": "All bookings",
+  "appName": "TravLuv",
+  "availableBalance": "Available balance",
+  "becomeHost": "Become a host",
+  "becomeHostMessage": "List your property and manage bookings with this account.",
+  "becomeHostTitle": "Start hosting?",
+  "biometricLock": "Biometric lock",
+  "biometricLockMessage": "Ask for fingerprint, face or device PIN when the app starts",
+  "bookedCount": "{count} booked",
+  "@bookedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "booking": "Booking",
+  "bookingCancelled": "Booking cancelled",
+  "bookingReference": "Booking reference: {value}",
+  "@bookingReference": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "bookingRequests": "Booking requests",
+  "bookings": "Bookings",
+  "calendar": "Calendar",
+  "cancelBooking": "Cancel booking",
+  "cancelBookingMessage": "You will get {refund} back. The cancellation fee is {fee}.",
+  "@cancelBookingMessage": {
+    "placeholders": {
+      "refund": {
+        "type": "String"
+      },
+      "fee": {
+        "type": "String"
+      }
+    }
+  },
+  "cancelBookingTitle": "Cancel this booking?",
+  "changePhoto": "Change photo",
+  "checkStatus": "Check status",
+  "checkout": "Confirm and pay",
+  "city": "City",
+  "clear": "Clear",
+  "closed": "Closed for booking",
+  "completePayment": "Complete payment",
+  "country": "Country",
+  "currency": "Currency",
+  "currentPrice": "Current price: {value}",
+  "@currentPrice": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "date": "Date",
+  "dates": "Dates",
+  "decline": "Decline",
+  "decrease": "Decrease {value}",
+  "@decrease": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "delete": "Delete",
+  "description": "Description",
+  "destinations": "Destinations",
+  "done": "Done",
+  "earnings": "Earnings",
+  "editProperty": "Edit details",
+  "email": "Email",
+  "emailInvalid": "Enter a valid email address",
+  "errorConflict": "This is no longer available. Check the updated details and try again.",
+  "errorFileTooLarge": "This file is too large.",
+  "errorForbidden": "You do not have access to this.",
+  "errorInvalidCredentials": "The email or password is incorrect.",
+  "errorLocationDisabled": "Turn on location services and try again.",
+  "errorNotFound": "We could not find this.",
+  "errorOffline": "You are offline. Check your connection and try again.",
+  "errorPermission": "TravLuv needs your permission for this.",
+  "errorTimeout": "This is taking too long. Please try again.",
+  "errorUnauthorized": "Please sign in again.",
+  "errorUnexpected": "Something went wrong. Please try again.",
+  "errorUnsupportedFile": "This file type is not supported.",
+  "errorValidation": "Check the details and try again.",
+  "expectedBy": "Expected by {value}",
+  "@expectedBy": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "experiences": "Experiences",
+  "exploreStays": "Explore stays",
+  "featuredStays": "Featured stays",
+  "fieldRequired": "This field is required",
+  "fullName": "Full name",
+  "getStarted": "Get started",
+  "goBack": "Go back",
+  "goHome": "Go to home",
+  "guestCount": "{count, plural, =1{1 guest} other{{count} guests}}",
+  "@guestCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "guestMessage": "Sign in to book stays, save favourites and see your trips.",
+  "guestTitle": "Welcome to TravLuv",
+  "guests": "Guests",
+  "haveAccount": "I already have an account",
+  "hidePassword": "Hide password",
+  "home": "Home",
+  "hostDashboard": "Dashboard",
+  "hostedBy": "Hosted by {value}",
+  "@hostedBy": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "hourly": "Hourly",
+  "hourlySlots": "Hourly slots",
+  "hourlyStays": "Hourly stays",
+  "hourlyStaysMessage": "Book a room for 3 to 6 hours, even today",
+  "hoursCount": "{count, plural, =1{1 hour} other{{count} hours}}",
+  "@hoursCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "increase": "Increase {value}",
+  "@increase": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "language": "Language",
+  "listingDraft": "Draft",
+  "listingInReview": "In review",
+  "listingLive": "Live",
+  "listingPaused": "Paused",
+  "localFood": "Local food",
+  "manageProperty": "Manage property",
+  "monthEarnings": "Earnings this month",
+  "myProperties": "Properties",
+  "nearbyStays": "Nearby stays",
+  "needAccount": "Create an account",
+  "newListing": "New",
+  "nextMonth": "Next month",
+  "nightlyPriceIn": "Price per night ({value})",
+  "@nightlyPriceIn": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "noBookings": "No bookings yet",
+  "noNotifications": "No notifications yet",
+  "noPayouts": "No payouts yet",
+  "noPropertiesTitle": "You have no properties yet",
+  "noResults": "Nothing found",
+  "noReviews": "No reviews yet",
+  "noRooms": "No rooms for these dates",
+  "noSavedMessage": "Tap the heart on a stay to save it here.",
+  "noSavedTitle": "No saved stays yet",
+  "noSlots": "No time slots available",
+  "noStaysMessage": "Try other dates or remove a filter.",
+  "noStaysTitle": "No stays found",
+  "noTripsMessage": "Your bookings will appear here.",
+  "noTripsTitle": "No trips yet",
+  "notifications": "Notifications",
+  "notifyMe": "Get booking updates",
+  "occupancy": "Occupancy",
+  "offlineBanner": "You are offline",
+  "onboardingMessage": "Homes, hotels, hourly rooms, local food and experiences in one place.",
+  "onboardingTitle": "Find a place you will love",
+  "openInMaps": "Open in Maps",
+  "openSettings": "Open settings",
+  "overnight": "Overnight",
+  "password": "Password",
+  "passwordTooShort": "Use at least {count} characters",
+  "@passwordTooShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "past": "Past",
+  "payAgain": "Try payment again",
+  "payAmount": "Pay {value}",
+  "@payAmount": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentCancelledMessage": "No payment was confirmed. You can try again from your booking.",
+  "paymentCancelledTitle": "Payment cancelled",
+  "paymentFailedMessage": "The payment did not go through. Try again or use another method.",
+  "paymentFailedTitle": "Payment failed",
+  "paymentPaidMessage": "We received your payment.",
+  "paymentPaidTitle": "Payment successful",
+  "paymentProcessingMessage": "We are confirming it with the payment provider. Please do not pay again.",
+  "paymentProcessingTitle": "Confirming your payment",
+  "paymentsUnavailable": "Online payment is not available right now.",
+  "payoutAccount": "Payout account",
+  "payoutAccountMissing": "Not set up",
+  "payoutFailed": "Failed",
+  "payoutPaid": "Paid",
+  "payoutScheduled": "Scheduled",
+  "payouts": "Payouts",
+  "pendingBalance": "Pending",
+  "photoCount": "{count, plural, =0{Take photos} =1{1 photo} other{{count} photos}}",
+  "@photoCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "photoOf": "Photo {index} of {count}",
+  "@photoOf": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playVideo": "Play video",
+  "popularDestinations": "Popular destinations",
+  "previousMonth": "Previous month",
+  "priceFrom": "From {value}",
+  "@priceFrom": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "priceInvalid": "Enter a valid price",
+  "pricePerNight": "{value} per night",
+  "@pricePerNight": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "propertyName": "Property name",
+  "propertyType": "Property type",
+  "recentlyViewed": "Recently viewed",
+  "refundFailed": "Refund failed. Please contact support.",
+  "refundOf": "Refund of {value}",
+  "@refundOf": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "register": "Create account",
+  "registerTitle": "Create your account",
+  "removeSaved": "Remove from wishlist",
+  "reserve": "Reserve",
+  "retry": "Try again",
+  "reviewComment": "Tell others about your stay",
+  "reviewRequests": "Review requests",
+  "reviewThanks": "Thank you for your review",
+  "reviews": "Reviews",
+  "roomCount": "{count, plural, =1{1 room} other{{count} rooms}}",
+  "@roomCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roomName": "Room name",
+  "rooms": "Rooms",
+  "roomsLeft": "{count, plural, =0{Sold out} =1{1 left} other{{count} left}}",
+  "@roomsLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "save": "Save",
+  "search": "Search",
+  "searchDestination": "Search destinations",
+  "searchHint": "City, area or property",
+  "seeAll": "See all",
+  "settings": "Settings",
+  "share": "Share",
+  "showPassword": "Show password",
+  "showRoute": "Show route",
+  "signIn": "Sign in",
+  "signInTitle": "Welcome back",
+  "signOut": "Sign out",
+  "slotInvalid": "A slot must last 3 to 6 hours and end by midnight.",
+  "slotOverlap": "This overlaps another slot.",
+  "slotPriceIn": "Slot price ({value})",
+  "@slotPriceIn": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "starCount": "{count, plural, =1{1 star} other{{count} stars}}",
+  "@starCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "startTime": "Start time",
+  "statusCancelled": "Cancelled",
+  "statusCompleted": "Completed",
+  "statusConfirmed": "Confirmed",
+  "statusDeclined": "Declined",
+  "statusExpired": "Expired",
+  "statusPendingHost": "Waiting for host",
+  "statusPendingPayment": "Payment needed",
+  "statusProcessing": "Processing",
+  "stayCount": "{count, plural, =1{1 stay} other{{count} stays}}",
+  "@stayCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "stays": "Stays",
+  "submit": "Submit",
+  "submitDocument": "Upload proof and submit for review",
+  "switchToHost": "Switch to host",
+  "switchToTraveller": "Switch to traveller",
+  "takePhotos": "Take photos",
+  "theme": "Theme",
+  "themeDark": "Dark",
+  "themeLight": "Light",
+  "themeSystem": "Same as device",
+  "timezone": "Timezone",
+  "total": "Total",
+  "trips": "Trips",
+  "typeApartment": "Apartment",
+  "typeHomestay": "Homestay",
+  "typeHostel": "Hostel",
+  "typeHotel": "Hotel",
+  "typeOther": "Other",
+  "typeResort": "Resort",
+  "typeVilla": "Villa",
+  "unlock": "Unlock",
+  "unlockTitle": "Unlock TravLuv",
+  "upcoming": "Upcoming",
+  "version": "Version {value}",
+  "@version": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "videoAdded": "Video added",
+  "viewBooking": "View booking",
+  "viewStay": "View stay",
+  "wishlist": "Wishlist",
+  "writeReview": "Write a review"
+}

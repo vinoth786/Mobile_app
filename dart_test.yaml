@@ -1,0 +1,4 @@
+tags:
+  # Rendered on macOS. Other systems rasterize text differently:
+  #   flutter test --exclude-tags golden
+  golden:

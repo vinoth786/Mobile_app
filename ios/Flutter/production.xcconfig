@@ -1,0 +1,9 @@
+#include "Generated.xcconfig"
+#include? "Secrets.xcconfig"
+
+APP_FLAVOR = production
+APP_DISPLAY_NAME = TravLuv
+APP_BUNDLE_ID = com.travluv.app
+// Keep equal to WEB_HOST in .env.production
+WEB_HOST = travluv.com
+MAPS_IOS_KEY = $(MAPS_IOS_KEY_PRODUCTION)
